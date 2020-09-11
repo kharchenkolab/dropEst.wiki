@@ -1,5 +1,14 @@
 Users are recommended to install dropEst with CMake, which will inform users of missing dependencies. 
 
+**The command for installing dropEst is:**
+```
+git clone https://github.com/hms-dbmi/dropEst.git
+cd dropEst
+cmake . 
+## check if there are errors
+make
+```
+
 Dependencies are described [here](https://dropest.readthedocs.io/en/latest/setup.html#manual-installation-of-dependencies
 ): 
 * Boost >= 1.54
@@ -14,18 +23,9 @@ Dependencies are described [here](https://dropest.readthedocs.io/en/latest/setup
 * Compiler with c++11 support (was tested with gcc >= 4.8.5 and CLang 3.9.1)
 * CMake >= 3.0
 
-NOTE: For bamtools, note that some linux distributions have separate packages for the library and the executable (e.g. on Ubuntu you need libbamtools-dev, but not bamtools) or you can build it locally and then specify the location of the build when running cmake (e.g. `cmake -D BAMTOOLS_ROOT=/home/username/bamtools`).
+**NOTE:** For bamtools, some linux distributions have separate packages for the library and the executable (e.g. on Ubuntu you need libbamtools-dev, but not bamtools) or you can build it locally and then specify the location of the build when running cmake (e.g. `cmake -D BAMTOOLS_ROOT=/home/username/bamtools`).
 
-The commands for installing dropEst are:
-```
-git clone https://github.com/hms-dbmi/dropEst.git
-cd dropEst
-cmake . 
-## check if there are errors
-make
-```
-
-Note that there are additional checks for R: 
+**Note that there are additional checks for R:** 
 
 (1) Users must set the variables R_ROOT and R_PACKAGES. To find these, try the following commands with your R session:
 ```
