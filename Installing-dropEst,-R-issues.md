@@ -1,7 +1,7 @@
 Users are recommended to install dropEst with CMake, which will inform users of missing dependencies. 
 
-Dependencies are described here: https://dropest.readthedocs.io/en/latest/setup.html#manual-installation-of-dependencies
-
+Dependencies are described [here](https://dropest.readthedocs.io/en/latest/setup.html#manual-installation-of-dependencies
+): 
 * Boost >= 1.54
 * BamTools library >= 2.5.0
     Note that some linux distributions have separate packages for the library and the executable (e.g. on Ubuntu you need libbamtools-dev, but not bamtools) or you can build it locally and then specify the location of the build when running cmake (e.g. `cmake -D BAMTOOLS_ROOT=/home/username/bamtools`).
@@ -16,6 +16,7 @@ Dependencies are described here: https://dropest.readthedocs.io/en/latest/setup.
 * CMake >= 3.0
 
 
+The commands for installing dropEst are:
 ```
 git clone https://github.com/hms-dbmi/dropEst.git
 cd dropEst
