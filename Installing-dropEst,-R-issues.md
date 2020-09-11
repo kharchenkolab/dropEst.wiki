@@ -1,4 +1,4 @@
-Users are recommended to install dropEst with CMake, which will inform users of missing dependencies. Common errors are described in [Troubleshooting](https://dropest.readthedocs.io/en/latest/setup.html#troubleshooting)
+Users are recommended to install dropEst with CMake, which will inform users of missing dependencies. Common issues are described in [Troubleshooting](https://dropest.readthedocs.io/en/latest/setup.html#troubleshooting)
 
 **The command for installing dropEst is:**
 ```
