@@ -3,8 +3,7 @@ Users are recommended to install dropEst with CMake, which will inform users of 
 Dependencies are described [here](https://dropest.readthedocs.io/en/latest/setup.html#manual-installation-of-dependencies
 ): 
 * Boost >= 1.54
-* BamTools library >= 2.5.0
-    Note that some linux distributions have separate packages for the library and the executable (e.g. on Ubuntu you need libbamtools-dev, but not bamtools) or you can build it locally and then specify the location of the build when running cmake (e.g. `cmake -D BAMTOOLS_ROOT=/home/username/bamtools`).
+* BamTools library >= 2.5.0  
 * Zlib (was tested on 1.2.11 version)
 * Bzip2 (was tested on 1.0.5 version)
 * R >= 3.2.2 with packages:
@@ -15,6 +14,7 @@ Dependencies are described [here](https://dropest.readthedocs.io/en/latest/setup
 * Compiler with c++11 support (was tested with gcc >= 4.8.5 and CLang 3.9.1)
 * CMake >= 3.0
 
+NOTE: For bamtools, note that some linux distributions have separate packages for the library and the executable (e.g. on Ubuntu you need libbamtools-dev, but not bamtools) or you can build it locally and then specify the location of the build when running cmake (e.g. `cmake -D BAMTOOLS_ROOT=/home/username/bamtools`).
 
 The commands for installing dropEst are:
 ```
