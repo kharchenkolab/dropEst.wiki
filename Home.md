@@ -1,1 +1,1 @@
-Welcome to the dropEst wiki!
+* [Installing dropEst, R issues](https://github.com/hms-dbmi/dropEst/wiki/Installing-dropEst,-R-issues)
